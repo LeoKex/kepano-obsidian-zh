@@ -1,13 +1,13 @@
 properties:
   file.name:
-    displayName: Title
+    displayName: 标题
   note.status:
-    displayName: Status
+    displayName: 状态
   note.published:
-    displayName: Published
+    displayName: 发布日期
 views:
   - type: table
-    name: All
+    name: 全部
     filters:
       and:
         - list(categories).contains(link("文章"))

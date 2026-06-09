@@ -4,16 +4,16 @@
     - '!file.name.contains("模板")'
 properties:
   note.author:
-    displayName: Author
+    displayName: 作者
   file.name:
-    displayName: Name
+    displayName: 名称
   note.year:
-    displayName: Year
+    displayName: 年份
   note.genre:
-    displayName: Genre
+    displayName: 类型
 views:
   - type: table
-    name: Books
+    name: 书籍
     order:
       - file.name
       - author
@@ -26,7 +26,7 @@ views:
       - property: file.name
         direction: ASC
   - type: table
-    name: Top rated
+    name: 高分
     order:
       - file.name
       - rating
@@ -35,7 +35,7 @@ views:
       - property: last
         direction: DESC
   - type: table
-    name: Author
+    name: 作者
     filters:
       and:
         - list(author).contains(this)
@@ -47,7 +47,7 @@ views:
       - property: genre
         direction: ASC
   - type: table
-    name: Genre
+    name: 类型
     filters:
       and:
         - list(genre).contains(this)

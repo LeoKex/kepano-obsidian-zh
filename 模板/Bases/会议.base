@@ -4,18 +4,18 @@
     - '!file.name.contains("模板")'
 properties:
   note.date:
-    displayName: Date
+    displayName: 日期
   note.people:
-    displayName: People
+    displayName: 人物
   note.type:
-    displayName: Type
+    displayName: 类型
   file.name:
-    displayName: Meeting
+    displayName: 会议
   note.org:
-    displayName: Org
+    displayName: 组织
 views:
   - type: table
-    name: Meetings
+    name: 会议
     order:
       - file.name
       - date
@@ -25,7 +25,7 @@ views:
       - property: date
         direction: ASC
   - type: table
-    name: Person
+    name: 人物
     filters:
       and:
         - list(people).contains(this)
@@ -38,7 +38,7 @@ views:
       - property: date
         direction: ASC
   - type: table
-    name: Type
+    name: 类型
     filters:
       and:
         - list(type).contains(this)

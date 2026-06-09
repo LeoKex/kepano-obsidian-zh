@@ -4,14 +4,14 @@
     - '!file.name.contains("模板")'
 properties:
   file.name:
-    displayName: Game
+    displayName: 游戏
   note.rating:
-    displayName: Rating
+    displayName: 评分
   note.last:
-    displayName: Last
+    displayName: 最近
 views:
   - type: table
-    name: Table
+    name: 表格
     order:
       - file.name
       - rating

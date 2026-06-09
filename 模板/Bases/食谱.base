@@ -4,20 +4,20 @@
     - '!file.name.contains("模板")'
 properties:
   file.name:
-    displayName: Name
+    displayName: 名称
   note.author:
-    displayName: Author
+    displayName: 作者
   note.type:
-    displayName: Type
+    displayName: 类型
   note.ingredients:
-    displayName: Ingredients
+    displayName: 食材
   note.cuisine:
-    displayName: Cuisine
+    displayName: 菜系
   note.rating:
-    displayName: Rating
+    displayName: 评分
 views:
   - type: table
-    name: Recipes
+    name: 食谱
     order:
       - file.name
       - type

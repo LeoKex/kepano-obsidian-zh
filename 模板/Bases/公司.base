@@ -4,16 +4,16 @@
     - '!file.name.contains("模板")'
 properties:
   file.name:
-    displayName: Company
+    displayName: 公司
   property.url:
-    displayName: Link
+    displayName: 路径
   note.url:
-    displayName: URL
+    displayName: 网址
   note.people:
-    displayName: People
+    displayName: 人物
 views:
   - type: table
-    name: Companies
+    name: 公司
     order:
       - file.name
       - url

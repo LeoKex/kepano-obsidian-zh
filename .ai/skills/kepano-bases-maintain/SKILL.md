@@ -18,7 +18,7 @@ Use this skill when changing the dynamic view layer.
 ## Workflow
 
 1. Identify the category page, Base file, templates, and property types involved.
-2. Check current embeds such as `![[电影.base#Favorites]]`.
+2. Check current embeds such as `![[电影.base#收藏]]`.
 3. Change the smallest necessary Base YAML.
 4. If renaming a view, update every `![[base#View]]` reference.
 5. If adding a property to a view, confirm templates or existing notes use it.
@@ -55,7 +55,7 @@ tags:
 Use a specific view only when the page should show a curated subset:
 
 ```markdown
-![[电影.base#Favorites]]
+![[电影.base#收藏]]
 ```
 
 ## Do Not
@@ -74,4 +74,3 @@ Use a specific view only when the page should show a curated subset:
 - Filters exclude templates when the view is for content notes.
 
 For full context, read `AI使用手册/03 Bases 视图系统.md`.
-

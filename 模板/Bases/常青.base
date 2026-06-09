@@ -4,12 +4,12 @@
     - '!file.name.contains("模板")'
 properties:
   file.name:
-    displayName: Name
+    displayName: 名称
   note.created:
-    displayName: Created
+    displayName: 创建时间
 views:
   - type: table
-    name: Evergreen
+    name: 常青笔记
     order:
       - file.name
       - created

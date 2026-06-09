@@ -3,7 +3,7 @@ filters:
     - file.path.contains("/Templates")
 views:
   - type: table
-    name: Table
+    name: 表格
     order:
       - file.name
       - categories

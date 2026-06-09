@@ -4,20 +4,20 @@
     - '!file.name.contains("模板")'
 properties:
   file.name:
-    displayName: Games
+    displayName: 游戏
   note.year:
-    displayName: Year
+    displayName: 年份
   note.maker:
-    displayName: Maker
+    displayName: 厂商
   note.rating:
-    displayName: Rating
+    displayName: 评分
   note.genre:
-    displayName: Genre
+    displayName: 类型
   note.last:
-    displayName: Last played
+    displayName: 最近游玩
 views:
   - type: table
-    name: Games
+    name: 游戏
     order:
       - file.name
       - maker
@@ -26,7 +26,7 @@ views:
       - rating
       - last
   - type: table
-    name: Studio
+    name: 工作室
     filters:
       and:
         - list(maker).contains(this)
@@ -38,7 +38,7 @@ views:
       - rating
       - last
   - type: table
-    name: Genre
+    name: 类型
     filters:
       and:
         - list(genre).contains(this)

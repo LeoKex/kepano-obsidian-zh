@@ -7,10 +7,10 @@ formulas:
   links: file.backlinks
 properties:
   formula.links:
-    displayName: Links
+    displayName: 链接
 views:
   - type: cards
-    name: Images
+    name: 图片
     filters:
       and:
         - this.file.hasLink(file)
@@ -21,11 +21,11 @@ views:
     image: file.file
     cardSize: 70
   - type: cards
-    name: All images
+    name: 全部图片
     image: file.file
     imageFit: ""
   - type: table
-    name: Unused attachements
+    name: 未使用附件
     filters:
       and:
         - formula.links.isEmpty()

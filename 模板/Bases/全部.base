@@ -3,14 +3,14 @@ formulas:
   Date: if(created,created,if(start,start))
 views:
   - type: table
-    name: All files
+    name: 全部文件
     order:
       - file.name
       - file.mtime
       - file.path
       - file.ext
   - type: cards
-    name: Images
+    name: 图片
     filters:
       and:
         - '!file.ext.containsAny("base", "canvas", "pdf", "md")'
@@ -21,7 +21,7 @@ views:
         direction: ASC
     image: file.file
   - type: cards
-    name: Images in posts
+    name: 文内图片
     filters:
       and:
         - "!formula.Embeds.isEmpty()"

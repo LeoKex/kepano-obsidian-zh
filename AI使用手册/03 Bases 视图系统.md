@@ -52,7 +52,7 @@ views:
 
 | 分类页 | 嵌入 Base | 作用 |
 |---|---|---|
-| `分类/电影.md` | `电影.base#Favorites`、`电影.base#Last seen` | 展示收藏电影和最近观看 |
+| `分类/电影.md` | `电影.base#收藏`、`电影.base#最近观看` | 展示收藏电影和最近观看 |
 | `分类/地点.md` | `地图.base`、`地点.base` | 展示地图和地点列表 |
 | `分类/书籍.md` | `书籍.base` | 展示书籍、最高评分、作者、类型 |
 | `分类/人物.md` | `人物.base` | 展示人物列表 |
@@ -80,13 +80,13 @@ filters:
 
 - `All`：全部电影。
 - `To-watch`：`last` 和 `rating` 都为空，表示待看。
-- `Favorites`：`rating > 6`，即 7 分电影。
-- `Last seen`：`last` 非空，按最近观看排序。
-- `Actor`：`list(cast).contains(this)`，在演员页上下文召回该演员参演电影。
-- `Genre`：`list(genre).contains(this)`，在类型页上下文召回该类型电影。
-- `Director`：`list(director).contains(this)`，在导演页上下文召回导演作品。
-- `Soundtrack`：`list(music).contains(this)`，在音乐人/配乐上下文召回相关电影。
-- `Theater`：`file.links.contains(this.file)`，通过正文链接召回与当前地点相关的电影。
+- `收藏`：`rating > 6`，即 7 分电影。
+- `最近观看`：`last` 非空，按最近观看排序。
+- `演员`：`list(cast).contains(this)`，在演员页上下文召回该演员参演电影。
+- `类型`：`list(genre).contains(this)`，在类型页上下文召回该类型电影。
+- `导演`：`list(director).contains(this)`，在导演页上下文召回导演作品。
+- `配乐`：`list(music).contains(this)`，在音乐人/配乐上下文召回相关电影。
+- `影院`：`file.links.contains(this.file)`，通过正文链接召回与当前地点相关的电影。
 
 ### 3.2 `书籍.base`
 
@@ -197,7 +197,7 @@ filters:
 
 `this` 是 Base 系统的关键。它指当前嵌入 Base 的页面。
 
-例如 `电影.base` 的 `Actor` 视图：
+例如 `电影.base` 的 `演员` 视图：
 
 ```yaml
 filters:
@@ -258,4 +258,3 @@ tags:
 
 ![[新分类.base]]
 ```
-

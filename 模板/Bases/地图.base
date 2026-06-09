@@ -7,18 +7,18 @@ formulas:
   Color: list(type)[0].asFile().properties.color
 properties:
   note.type:
-    displayName: Type
+    displayName: 类型
   note.rating:
-    displayName: Rating
+    displayName: 评分
   note.loc:
-    displayName: Location
+    displayName: 位置
   file.name:
-    displayName: Name
+    displayName: 名称
   note.last:
-    displayName: Last
+    displayName: 最近
 views:
   - type: map
-    name: Map
+    name: 地图
     order:
       - file.name
       - rating
@@ -38,7 +38,7 @@ views:
     markerIcon: formula.Icon
     markerColor: formula.Color
   - type: map
-    name: Location
+    name: 位置
     filters:
       or:
         - list(loc).contains(this)
@@ -62,7 +62,7 @@ views:
     markerIcon: formula.Icon
     markerColor: formula.Color
   - type: map
-    name: Type
+    name: 类型
     filters:
       and:
         - list(type).contains(this)

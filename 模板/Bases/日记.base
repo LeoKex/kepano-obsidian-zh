@@ -7,16 +7,16 @@ filters:
     - file.links.contains(this.file)
 properties:
   file.name:
-    displayName: Entry
+    displayName: 条目
   note.categories:
-    displayName: Categories
+    displayName: 分类
   note.created:
-    displayName: Created
+    displayName: 创建时间
   note.tags:
-    displayName: Tags
+    displayName: 标签
 views:
   - type: table
-    name: Daily notes
+    name: 每日笔记
     filters:
       and:
         - '!file.tags.contains("daily")'
@@ -41,7 +41,7 @@ views:
       note.created: 128
       note.categories: 119
   - type: table
-    name: Monthly
+    name: 月度
     filters:
       and:
         - '!file.tags.contains("daily")'
@@ -57,7 +57,7 @@ views:
       - property: created
         direction: DESC
   - type: table
-    name: Yearly
+    name: 年度
     filters:
       and:
         - '!file.tags.contains("daily")'

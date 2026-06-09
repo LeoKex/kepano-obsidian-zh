@@ -6,14 +6,14 @@ formulas:
   Age: (now() - birthday).years.floor()
 properties:
   file.name:
-    displayName: Name
+    displayName: 名称
   note.tags:
-    displayName: Tags
+    displayName: 标签
   note.birthday:
-    displayName: Birthday
+    displayName: 生日
 views:
   - type: table
-    name: All people
+    name: 全部人物
     order:
       - file.name
       - tags

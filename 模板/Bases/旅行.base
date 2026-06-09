@@ -4,16 +4,16 @@
     - '!file.name.contains("模板")'
 properties:
   note.start:
-    displayName: Start
+    displayName: 开始
   note.end:
-    displayName: End
+    displayName: 结束
   file.name:
-    displayName: Trip
+    displayName: 旅行
   note.loc:
-    displayName: Location
+    displayName: 位置
 views:
   - type: table
-    name: All trips
+    name: 全部旅行
     filters:
       and:
         - '!file.name.contains("Planning")'
@@ -28,7 +28,7 @@ views:
     columnSize:
       file.name: 255
   - type: table
-    name: Location
+    name: 位置
     filters:
       and:
         - list(loc).contains(this)

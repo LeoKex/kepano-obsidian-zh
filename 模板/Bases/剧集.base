@@ -4,22 +4,22 @@
     - note.categories.contains(link("剧集"))
 properties:
   file.name:
-    displayName: Name
+    displayName: 名称
   note.last:
-    displayName: Last
+    displayName: 最近观看
   note.rating:
-    displayName: Rating
+    displayName: 评分
   note.year:
-    displayName: Year
+    displayName: 年份
   note.director:
-    displayName: Director
+    displayName: 导演
   note.genre:
-    displayName: Genre
+    displayName: 类型
   note.cast:
-    displayName: Cast
+    displayName: 演员
 views:
   - type: table
-    name: All
+    name: 全部
     order:
       - file.name
       - year
@@ -35,7 +35,7 @@ views:
       - property: director
         direction: ASC
   - type: table
-    name: Favorites
+    name: 收藏
     filters:
       and:
         - note.rating > 6
@@ -47,7 +47,7 @@ views:
       - director
       - genre
   - type: table
-    name: Last seen
+    name: 最近观看
     filters:
       and:
         - not(empty(note.last))
@@ -63,7 +63,7 @@ views:
         direction: DESC
     limit: 20
   - type: table
-    name: Actor
+    name: 演员
     filters:
       and:
         - list(cast).contains(this)
@@ -73,7 +73,7 @@ views:
       - director
       - genre
   - type: table
-    name: Genre
+    name: 类型
     filters:
       and:
         - list(genre).contains(this)
@@ -83,7 +83,7 @@ views:
       - director
       - genre
   - type: table
-    name: Director
+    name: 导演
     filters:
       and:
         - list(director).contains(this)

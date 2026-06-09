@@ -4,12 +4,12 @@
     - '!file.name.contains("模板")'
 properties:
   file.name:
-    displayName: Podcast
+    displayName: 播客
   note.host:
-    displayName: Host
+    displayName: 主持人
 views:
   - type: table
-    name: Table
+    name: 表格
     order:
       - file.name
       - host

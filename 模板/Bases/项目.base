@@ -4,18 +4,18 @@ filters:
     - note.categories.contains(link("项目"))
 properties:
   note.status:
-    displayName: Status
+    displayName: 状态
   note.url:
-    displayName: URL
+    displayName: 网址
   file.name:
-    displayName: Name
+    displayName: 名称
   note.type:
-    displayName: Type
+    displayName: 类型
   note.year:
-    displayName: Year
+    displayName: 年份
 views:
   - type: table
-    name: Table
+    name: 表格
     order:
       - file.name
       - type

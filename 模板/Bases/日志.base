@@ -4,12 +4,12 @@
     - tags.contains("journal")
 properties:
   file.name:
-    displayName: Entry
+    displayName: 条目
   note.created:
-    displayName: Created
+    displayName: 创建时间
 views:
   - type: table
-    name: Table
+    name: 表格
     order:
       - file.name
       - created

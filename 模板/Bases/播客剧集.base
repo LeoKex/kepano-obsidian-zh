@@ -4,22 +4,22 @@
     - '!file.name.contains("模板")'
 properties:
   file.name:
-    displayName: Podcast
+    displayName: 播客
   note.show:
-    displayName: Show
+    displayName: 播客
   note.guests:
-    displayName: Guests
+    displayName: 嘉宾
   note.episode:
-    displayName: Episode
+    displayName: 集数
   note.rating:
-    displayName: Rating
+    displayName: 评分
   note.published:
-    displayName: Published
+    displayName: 发布日期
   note.guest:
-    displayName: Guest
+    displayName: 嘉宾
 views:
   - type: table
-    name: All episodes
+    name: 全部剧集
     order:
       - file.name
       - show
@@ -31,7 +31,7 @@ views:
       - property: published
         direction: DESC
   - type: table
-    name: Show
+    name: 播客
     filters:
       and:
         - list(show).contains(this)
@@ -43,7 +43,7 @@ views:
       - published
       - guest
   - type: table
-    name: Guest
+    name: 嘉宾
     filters:
       and:
         - list(guest).contains(this)

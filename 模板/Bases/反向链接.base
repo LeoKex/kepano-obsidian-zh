@@ -5,14 +5,14 @@ formulas:
   Path: file.path
 properties:
   note.created:
-    displayName: Date
+    displayName: 日期
   file.name:
-    displayName: Title
+    displayName: 标题
   note.categories:
-    displayName: Categories
+    displayName: 分类
 views:
   - type: table
-    name: Backlinks
+    name: 反向链接
     order:
       - file.name
       - categories
@@ -21,7 +21,7 @@ views:
       - property: created
         direction: DESC
   - type: table
-    name: Recent entries
+    name: 最近条目
     order:
       - file.name
       - created

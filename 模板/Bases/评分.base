@@ -3,16 +3,16 @@ filters:
     - rating > 0
 properties:
   note.rating:
-    displayName: Rating
+    displayName: 评分
   note.last:
-    displayName: Last
+    displayName: 最近
   file.name:
-    displayName: Name
+    displayName: 名称
   note.categories:
-    displayName: Categories
+    displayName: 分类
 views:
   - type: table
-    name: Ratings
+    name: 评分
     order:
       - file.name
       - rating
@@ -24,7 +24,7 @@ views:
     columnSize:
       file.name: 238
   - type: table
-    name: Recent
+    name: 近期
     filters:
       and:
         - last > now() - "60d"

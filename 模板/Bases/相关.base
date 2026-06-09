@@ -8,18 +8,18 @@ formulas:
   TagsOverlap: list(this.file.tags).filter(list(file.tags).containsAny(value)).unique().length
 properties:
   formula.LinksOverlap:
-    displayName: Links overlap
+    displayName: 链接重叠
   file.name:
-    displayName: Name
+    displayName: 名称
   formula.BacklinksCount:
-    displayName: Backlinks count
+    displayName: 反向链接数
   formula.TagsOverlap:
-    displayName: Tags overlap
+    displayName: 标签重叠
   formula.Related:
-    displayName: Links
+    displayName: 关联链接
 views:
   - type: table
-    name: Related
+    name: 相关
     filters:
       or:
         - formula.LinksOverlap > 2

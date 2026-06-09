@@ -8,26 +8,26 @@ formulas:
   perUse: (price / formula.totalUses).toFixed(2)
 properties:
   note.monthlyUses:
-    displayName: Uses/month
+    displayName: 每月使用次数
   formula.Owned:
-    displayName: Months
+    displayName: 持有月数
   formula.totalUses:
-    displayName: Total uses
+    displayName: 累计使用次数
   formula.perUse:
-    displayName: Per use
+    displayName: 单次成本
   note.price:
-    displayName: Price
+    displayName: 价格
   note.rating:
-    displayName: Rating
+    displayName: 评分
   note.acquired:
-    displayName: Acquired
+    displayName: 购入时间
   note.type:
-    displayName: Type
+    displayName: 类型
   file.name:
-    displayName: Product
+    displayName: 产品
 views:
   - type: table
-    name: Products
+    name: 产品
     order:
       - file.name
       - acquired
@@ -60,7 +60,7 @@ views:
       formula.Owned: 113
       formula.totalUses: 115
   - type: table
-    name: Cost per use
+    name: 每次使用成本
     filters:
       and:
         - note.monthlyUses > 0
@@ -90,7 +90,7 @@ views:
       formula.totalUses: 100
       formula.perUse: 93
   - type: table
-    name: Maker
+    name: 厂商
     filters:
       and:
         - list(maker).contains(this)
@@ -118,7 +118,7 @@ views:
       note.monthlyUses: 82
       formula.totalUses: 115
   - type: table
-    name: Type
+    name: 类型
     filters:
       and:
         - list(type).contains(this)

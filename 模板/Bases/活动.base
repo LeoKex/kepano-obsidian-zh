@@ -4,14 +4,14 @@
     - '!file.name.contains("模板")'
 properties:
   note.end:
-    displayName: End
+    displayName: 结束
   note.loc:
-    displayName: Location
+    displayName: 位置
   note.start:
-    displayName: Start
+    displayName: 开始
 views:
   - type: table
-    name: Events
+    name: 活动
     order:
       - file.name
       - start
@@ -21,7 +21,7 @@ views:
       - property: start
         direction: DESC
   - type: table
-    name: Type
+    name: 类型
     filters:
       and:
         - list(type).contains(this)
@@ -33,7 +33,7 @@ views:
       - property: start
         direction: DESC
   - type: table
-    name: Location
+    name: 位置
     filters:
       and:
         - list(loc).contains(this)

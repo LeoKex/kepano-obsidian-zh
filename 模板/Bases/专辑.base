@@ -4,20 +4,20 @@
     - '!file.name.contains("模板")'
 properties:
   file.name:
-    displayName: Album
+    displayName: 专辑
   note.year:
-    displayName: Year
+    displayName: 年份
   note.artist:
-    displayName: Artist
+    displayName: 音乐人
   note.created:
-    displayName: Added
+    displayName: 添加时间
   note.rating:
-    displayName: Rating
+    displayName: 评分
   note.genre:
-    displayName: Genre
+    displayName: 类型
 views:
   - type: table
-    name: Albums
+    name: 专辑
     order:
       - file.name
       - artist
@@ -25,7 +25,7 @@ views:
       - year
       - genre
   - type: table
-    name: Artist
+    name: 音乐人
     filters:
       and:
         - list(artist).contains(this)
@@ -36,7 +36,7 @@ views:
       - year
       - genre
   - type: table
-    name: Genre
+    name: 类型
     filters:
       and:
         - list(genre).contains(this)

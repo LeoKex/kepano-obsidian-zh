@@ -3,16 +3,16 @@ filters:
     - list(genre).contains(this)
 properties:
   note.rating:
-    displayName: Rating
+    displayName: 评分
   note.categories:
-    displayName: Category
+    displayName: 分类
   note.last:
-    displayName: Last
+    displayName: 最近
   file.name:
-    displayName: Name
+    displayName: 名称
 views:
   - type: table
-    name: Genre
+    name: 类型
     order:
       - file.name
       - rating
