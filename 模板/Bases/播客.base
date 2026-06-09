@@ -1,0 +1,15 @@
+﻿filters:
+  and:
+    - note.categories.contains(link("播客"))
+    - '!file.name.contains("模板")'
+properties:
+  file.name:
+    displayName: Podcast
+  note.host:
+    displayName: Host
+views:
+  - type: table
+    name: Table
+    order:
+      - file.name
+      - host

@@ -1,0 +1,21 @@
+properties:
+  file.name:
+    displayName: Title
+  note.status:
+    displayName: Status
+  note.published:
+    displayName: Published
+views:
+  - type: table
+    name: All
+    filters:
+      and:
+        - list(categories).contains(link("文章"))
+        - '!file.name.contains("模板")'
+    order:
+      - file.name
+      - status
+      - published
+    sort:
+      - property: published
+        direction: DESC

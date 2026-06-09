@@ -1,0 +1,18 @@
+﻿filters:
+  and:
+    - categories.contains(link("桌游"))
+    - '!file.name.contains("模板")'
+properties:
+  file.name:
+    displayName: Game
+  note.rating:
+    displayName: Rating
+  note.last:
+    displayName: Last
+views:
+  - type: table
+    name: Table
+    order:
+      - file.name
+      - rating
+      - last
